@@ -25,3 +25,11 @@ python -m venv venv
 .\venv\Scripts\activate
 pip install -r requirements.txt
 streamlit run app.py
+
+## Output Screenshots
+
+### Model v1 (Before Retraining — Overfit & Rule Errors)
+![Model v1 Output](Screenshots/lora_v1%20Output.png)
+
+### Model v2 (After Retraining — Generated Python Code)
+![Model v2 Output](Screenshots/lora_v2%20Output.png)
