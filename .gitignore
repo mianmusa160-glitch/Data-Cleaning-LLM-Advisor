@@ -1,0 +1,10 @@
+venv/
+__pycache__/
+*.pyc
+outputs/
+unsloth_compiled_cache/
+lora_model/
+lora_model_v2/
+*.zip
+*.safetensors
+.env
